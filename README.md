@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://tohoku-nlp.github.io/OrigamiTrace/"><img src="https://img.shields.io/badge/OrigamiTrace-Project%20Page-6a9a32?logo=googlechrome&logoColor=white" alt="Project Page"></a>
   <a href="https://doi.org/10.7910/DVN/V6T9LX"><img src="https://img.shields.io/badge/Dataset-Harvard%20Dataverse-c9a227" alt="Dataset"></a>
+  <a href="https://arxiv.org/abs/2611.36124"><img src="https://img.shields.io/badge/arXiv-2611.36124-b31b1b" alt="arXiv"></a>
   <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/139109"><img src="https://img.shields.io/badge/NeurIPS-2026-3b78b5" alt="NeurIPS 2026"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-555555" alt="License: MIT"></a>
 </p>
